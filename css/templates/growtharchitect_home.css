@@ -1,0 +1,360 @@
+/* ==========================================================================
+   GrowthArchitect Home — Template-level CSS overrides
+   Applies the Stitch design system to existing Core Code modules
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Global: body background and typography
+   -------------------------------------------------------------------------- */
+
+body {
+	background-color: var(--backgroundColour);
+	color: var(--textColour);
+	font-family: var(--fontSecondary);
+}
+
+/* --------------------------------------------------------------------------
+   Navigation: glassmorphism header
+   -------------------------------------------------------------------------- */
+
+.c-header {
+	background-color: rgb(255 255 255 / 0.9);
+}
+
+@supports (backdrop-filter: blur(20px)) {
+	.c-header {
+		background-color: rgb(255 255 255 / 0.8);
+		backdrop-filter: blur(20px);
+	}
+}
+
+.c-header__logo {
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBlack);
+	color: var(--primaryColourDark);
+}
+
+/* --------------------------------------------------------------------------
+   Banner Hero overrides
+   -------------------------------------------------------------------------- */
+
+.m-bannerHero__heading {
+	font-family: var(--fontPrimary);
+	font-size: var(--displaySize);
+	font-weight: var(--fontBlack);
+	color: var(--primaryColour);
+	line-height: 1.05;
+	letter-spacing: -0.025em;
+}
+
+.m-bannerHero__summary {
+	font-family: var(--fontSecondary);
+	font-size: var(--pXl);
+	color: var(--textColourLight);
+	line-height: 1.625;
+}
+
+/* Primary CTA — gradient pill */
+.m-bannerHero .e-button--primary {
+	background: linear-gradient(to right, var(--primaryColour), var(--primaryColourDark));
+	color: var(--white);
+	border-radius: 9999px;
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBold);
+	padding: var(--space16) var(--space32);
+	border: none;
+}
+
+/* Secondary CTA — ghost pill */
+.m-bannerHero .e-button--secondary {
+	background: var(--secondaryColour);
+	color: var(--white);
+	border-radius: 9999px;
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBold);
+	padding: var(--space16) var(--space32);
+	border: none;
+}
+
+/* --------------------------------------------------------------------------
+   Quick Links overrides — hover colour inversion
+   -------------------------------------------------------------------------- */
+
+.m-quickLinks__card {
+	background-color: var(--white);
+	border-radius: var(--radiusXl);
+	padding: var(--space40);
+	border: none;
+	transition: background-color 0.5s var(--easeOut), color 0.5s var(--easeOut);
+}
+
+.m-quickLinks__card:hover {
+	background-color: var(--primaryColourDark);
+}
+
+.m-quickLinks__card:hover .m-quickLinks__heading,
+.m-quickLinks__card:hover .m-quickLinks__summary {
+	color: var(--white);
+}
+
+.m-quickLinks__card:hover .m-quickLinks__link {
+	color: var(--highlightColour);
+}
+
+.m-quickLinks__card:hover .m-quickLinks__icon {
+	color: var(--white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.m-quickLinks__card {
+		transition: none;
+	}
+}
+
+.m-quickLinks__heading {
+	font-family: var(--fontPrimary);
+	font-size: var(--h4);
+	font-weight: var(--fontBold);
+}
+
+.m-quickLinks__summary {
+	font-family: var(--fontSecondary);
+	color: var(--textColourLight);
+}
+
+.m-quickLinks__link {
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBold);
+	color: var(--secondaryColour);
+}
+
+.m-quickLinks__icon {
+	color: var(--primaryColour);
+}
+
+/* --------------------------------------------------------------------------
+   Logo Section overrides
+   -------------------------------------------------------------------------- */
+
+.m-logoSection__heading {
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBold);
+	color: var(--textColourLight);
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	font-size: var(--pSm);
+}
+
+/* --------------------------------------------------------------------------
+   Text & Media overrides — service sections
+   -------------------------------------------------------------------------- */
+
+.m-textMedia__subheading {
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBlack);
+	font-size: var(--pXl);
+	color: var(--primaryColour);
+}
+
+.m-textMedia__heading {
+	font-family: var(--fontPrimary);
+	font-size: var(--h2);
+	font-weight: var(--fontBlack);
+	color: var(--primaryColour);
+}
+
+.m-textMedia__summary {
+	font-family: var(--fontSecondary);
+	font-size: var(--pLg);
+	color: var(--textColourLight);
+	line-height: 1.625;
+}
+
+/* Rotated image decoration */
+.m-textMedia__image {
+	border-radius: var(--radiusXl);
+	rotate: 1deg;
+	transition: rotate 0.5s var(--easeOut);
+}
+
+.m-textMedia__image:hover {
+	rotate: 0deg;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.m-textMedia__image {
+		rotate: 0deg;
+		transition: none;
+	}
+}
+
+/* CTA buttons in text-media sections */
+.m-textMedia .e-button--primary {
+	background-color: var(--primaryColour);
+	color: var(--white);
+	border-radius: 9999px;
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBold);
+	padding: var(--space16) var(--space32);
+	border: none;
+	transition: background-color var(--transitionSpeed) var(--easeOut);
+}
+
+.m-textMedia .e-button--primary:hover {
+	background-color: var(--primaryColourDark);
+}
+
+/* --------------------------------------------------------------------------
+   Testimonial overrides — editorial centered layout
+   -------------------------------------------------------------------------- */
+
+.m-testimonial {
+	text-align: center;
+}
+
+.m-testimonial__quote {
+	font-family: var(--fontPrimary);
+	font-size: var(--h2);
+	font-weight: var(--fontMedium);
+	color: var(--primaryColour);
+	font-style: italic;
+	line-height: 1.3;
+	max-width: 56rem;
+	margin-inline: auto;
+}
+
+.m-testimonial__author {
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBlack);
+	font-size: var(--pXl);
+	color: var(--primaryColour);
+}
+
+.m-testimonial__role {
+	font-family: var(--fontSecondary);
+	font-weight: var(--fontMedium);
+	color: var(--textColourLight);
+}
+
+.m-testimonial__image {
+	border-radius: var(--radiusAvatar);
+	outline: var(--border3) solid var(--primaryFixed);
+	outline-offset: var(--space4);
+}
+
+/* --------------------------------------------------------------------------
+   Call to Action overrides — rounded primary container
+   -------------------------------------------------------------------------- */
+
+.m-callToAction {
+	background: var(--primaryColour);
+	border-radius: var(--radiusXl);
+	padding: var(--space96);
+	color: var(--white);
+}
+
+@media (width < 992px) {
+	.m-callToAction {
+		padding: var(--space48);
+	}
+}
+
+.m-callToAction__heading {
+	font-family: var(--fontPrimary);
+	font-size: clamp(3rem, 5vw + 0.5rem, 4.5rem);
+	font-weight: var(--fontBlack);
+	color: var(--white);
+	letter-spacing: -0.025em;
+}
+
+.m-callToAction__summary {
+	font-family: var(--fontSecondary);
+	font-size: var(--pXl);
+	color: var(--primaryColourLight);
+}
+
+.m-callToAction .e-button--primary {
+	background-color: var(--secondaryColour);
+	color: var(--white);
+	border-radius: 9999px;
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBold);
+	font-size: var(--pXl);
+	padding: var(--space20) var(--space40);
+	border: none;
+}
+
+.m-callToAction .e-button--secondary {
+	background-color: rgb(255 255 255 / 0.1);
+	color: var(--white);
+	border-radius: 9999px;
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBold);
+	font-size: var(--pXl);
+	padding: var(--space20) var(--space40);
+	border: none;
+	transition: background-color var(--transitionSpeed) var(--easeOut);
+}
+
+.m-callToAction .e-button--secondary:hover {
+	background-color: rgb(255 255 255 / 0.2);
+}
+
+/* --------------------------------------------------------------------------
+   Footer overrides
+   -------------------------------------------------------------------------- */
+
+.c-footer {
+	background-color: var(--backgroundColour);
+	border-radius: var(--radiusXl) var(--radiusXl) 0 0;
+}
+
+.c-footer__heading {
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBold);
+	color: var(--primaryColour);
+}
+
+.c-footer__link {
+	color: rgb(26 28 25 / 0.7);
+	transition: color var(--transitionSpeed) var(--easeOut), translate var(--transitionSpeed) var(--easeOut);
+}
+
+.c-footer__link:hover {
+	color: var(--primaryColourDark);
+	translate: var(--space4) 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.c-footer__link {
+		transition: color var(--transitionSpeed) var(--easeOut);
+	}
+
+	.c-footer__link:hover {
+		translate: 0;
+	}
+}
+
+/* --------------------------------------------------------------------------
+   Global button pill style
+   -------------------------------------------------------------------------- */
+
+.e-button {
+	border-radius: 9999px;
+	font-family: var(--fontPrimary);
+	font-weight: var(--fontBold);
+	min-height: var(--touchArea);
+}
+
+/* --------------------------------------------------------------------------
+   Surface section backgrounds
+   Used via DnD section background color in the page editor
+   -------------------------------------------------------------------------- */
+
+.m-section--surfaceLow {
+	background-color: var(--surfaceLow);
+}
+
+.m-section--surfaceHigh {
+	background-color: var(--surfaceHigh);
+}

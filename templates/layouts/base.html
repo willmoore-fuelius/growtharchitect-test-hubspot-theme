@@ -89,20 +89,37 @@ templateType: none
 				--grey90: #1D252D;
 
 				/* Brand */
-				--primary10: #46107b;
-				--primary20: #ee52ac;
-				--primary30: #e3f7e8;
+				--primary10: #31006f;
+				--primary20: #b80f55;
+				--primary30: #7bfd94;
 
 				/* Theme Colors - Used by components (video player, etc.) */
 				--primaryColour: var(--primary10);
-				--secondaryColour: var(--grey60);
-				--tertiaryColour: var(--primary20);
+				--secondaryColour: var(--primary20);
+				--tertiaryColour: #002b0d;
 				--highlightColour: var(--primary30);
 				--primaryTextColour: var(--white);
 				--secondaryTextColour: var(--white);
-				--tertiaryTextColour: var(--black);
+				--tertiaryTextColour: var(--white);
 				--highlightTextColour: var(--black);
 				--contentBackgroundColour: var(--white);
+
+				/* GrowthArchitect — extended palette */
+				--primaryColourDark: #491d8e;
+				--primaryColourLight: #b790ff;
+				--secondaryColourLight: #fe4e87;
+				--tertiaryColourLight: #34bb5c;
+				--tertiaryColourDark: #004419;
+				--backgroundColour: #fafaf3;
+				--surfaceLow: #f4f4ee;
+				--surfaceMid: #eeeee8;
+				--surfaceHigh: #e8e8e2;
+				--surfaceHighest: #e3e3dd;
+				--textColour: #1a1c19;
+				--textColourLight: #4a4452;
+				--textColourInverse: #fff;
+				--outlineVariant: #ccc3d4;
+				--primaryFixed: #ebdcff;
 
 				/* Semantic State Colors */
 				--colorSuccess: #10b981;
@@ -117,16 +134,18 @@ templateType: none
 				--easeInOut: cubic-bezier(0.4, 0, 0.2, 1);
 
 				/* FONTS - FAMILIES */
-				--fontPrimary: "Montserrat", sans-serif;
-				--fontSecondary: 'open-sans', sans-serif;
+				--fontPrimary: "Inter", sans-serif;
+				--fontSecondary: "Work Sans", sans-serif;
 				--fontAwesome: 'Font Awesome 6 Free';
 
 				/* FONTS - WEIGHTS */
 				--fontLight: 300;
 				--fontRegular: 400;
+				--fontMedium: 500;
 				--fontSemibold: 600;
 				--fontBold: 700;
-				--fontXbold: 900;
+				--fontXbold: 800;
+				--fontBlack: 900;
 
 				/* FONTS - SIZES - Fluid typography with clamp() */
 				--h1: clamp(2.1875rem, 4vw + 1rem, 3.875rem); /* 35px → 62px */
@@ -143,6 +162,9 @@ templateType: none
 				--h4Min: 1.125rem;   /* 18px */
 				--h5Min: 0.875rem;   /* 14px */
 				--h6Min: 0.8125rem;  /* 13px */
+
+				/* FONTS - DISPLAY SIZE for hero/oversized headings */
+				--displaySize: clamp(3rem, 5vw + 1rem, 6rem); /* 48px → 96px */
 
 				--pXs: 0.75rem; /* 12px */
 				--pSm: 0.875rem; /* 14px */
@@ -182,9 +204,9 @@ templateType: none
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 		{# Load fonts with font-display: swap (prevents FOIT) - Deferred for performance #}
-		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 		<noscript>
-			<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+			<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 		</noscript>
 
 		{# DNS Prefetch for HubSpot third-party domains #}

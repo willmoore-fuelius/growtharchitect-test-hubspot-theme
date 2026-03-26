@@ -1,0 +1,95 @@
+{% if module.scrollid %}
+<div id="{{ module.scrollid }}" class="js-module">
+{% endif %}
+
+<div id="{{ name }}" class="m-caseStudyBento">
+	<div class="o-wrapper o-wrapper--module" style="--moduleTopSpacingMobile: {{ module.style.spacing_alignment.spacing.mobile.padding_top }}px; --moduleBottomSpacingMobile: {{ module.style.spacing_alignment.spacing.mobile.padding_bottom }}px; --moduleTopSpacingDesktop: {{ module.style.spacing_alignment.spacing.desktop.padding_top }}px; --moduleBottomSpacingDesktop: {{ module.style.spacing_alignment.spacing.desktop.padding_bottom }}px;">
+		<div class="o-container">
+
+			<div class="m-caseStudyBento__header">
+				<div class="m-caseStudyBento__headerContent">
+					{% if module.heading %}
+					<{{ module.heading_type }} class="m-caseStudyBento__heading">{{ module.heading }}</{{ module.heading_type }}>
+					{% endif %}
+
+					{% if module.summary %}
+					<p class="m-caseStudyBento__summary">{{ module.summary }}</p>
+					{% endif %}
+				</div>
+
+				{% if module.add_header_cta and module.header_cta.link_text %}
+				<div class="m-caseStudyBento__headerCta">
+					<a href="{{ module.header_cta.link_field.url.href }}" class="m-caseStudyBento__headerLink" {% if module.header_cta.link_field.open_in_new_tab %}target="_blank" rel="noopener noreferrer"{% endif %}>
+						{{ module.header_cta.link_text }}
+					</a>
+				</div>
+				{% endif %}
+			</div>
+
+			<div class="m-caseStudyBento__grid">
+
+				{# Featured card — large image card #}
+				{% if module.featured_case_study %}
+				<div class="m-caseStudyBento__featured">
+					{% if module.featured_case_study.image.src %}
+					<img class="m-caseStudyBento__featuredImage" src="{{ module.featured_case_study.image.src }}" alt="{{ module.featured_case_study.image.alt }}" loading="lazy" width="{{ module.featured_case_study.image.width }}" height="{{ module.featured_case_study.image.height }}">
+					{% endif %}
+					<div class="m-caseStudyBento__featuredOverlay"></div>
+					<div class="m-caseStudyBento__featuredContent">
+						{% if module.featured_case_study.tag %}
+						<span class="m-caseStudyBento__tag m-caseStudyBento__tag--featured">{{ module.featured_case_study.tag }}</span>
+						{% endif %}
+
+						{% if module.featured_case_study.heading %}
+						<h3 class="m-caseStudyBento__featuredHeading">{{ module.featured_case_study.heading }}</h3>
+						{% endif %}
+
+						{% if module.featured_case_study.summary %}
+						<p class="m-caseStudyBento__featuredSummary">{{ module.featured_case_study.summary }}</p>
+						{% endif %}
+
+						{% if module.featured_case_study.link_text %}
+						<a href="{{ module.featured_case_study.link.url.href }}" class="m-caseStudyBento__link m-caseStudyBento__link--featured" {% if module.featured_case_study.link.open_in_new_tab %}target="_blank" rel="noopener noreferrer"{% endif %}>
+							{{ module.featured_case_study.link_text }}
+							<svg class="m-caseStudyBento__linkIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+						</a>
+						{% endif %}
+					</div>
+				</div>
+				{% endif %}
+
+				{# Stacked smaller cards #}
+				<div class="m-caseStudyBento__stack">
+					{% for item in module.case_studies %}
+					<div class="m-caseStudyBento__card m-caseStudyBento__card--{{ item.background_style }}">
+						{% if item.tag %}
+						<span class="m-caseStudyBento__tag m-caseStudyBento__tag--{{ item.background_style }}">{{ item.tag }}</span>
+						{% endif %}
+
+						{% if item.heading %}
+						<h3 class="m-caseStudyBento__cardHeading">{{ item.heading }}</h3>
+						{% endif %}
+
+						{% if item.summary %}
+						<p class="m-caseStudyBento__cardSummary">{{ item.summary }}</p>
+						{% endif %}
+
+						{% if item.link_text %}
+						<a href="{{ item.link.url.href }}" class="m-caseStudyBento__link m-caseStudyBento__link--{{ item.background_style }}" {% if item.link.open_in_new_tab %}target="_blank" rel="noopener noreferrer"{% endif %}>
+							{{ item.link_text }}
+							<svg class="m-caseStudyBento__linkIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+						</a>
+						{% endif %}
+					</div>
+					{% endfor %}
+				</div>
+
+			</div>
+
+		</div>
+	</div>
+</div>
+
+{% if module.scrollid %}
+</div>
+{% endif %}
