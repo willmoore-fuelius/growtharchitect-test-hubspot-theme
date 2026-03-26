@@ -1,0 +1,393 @@
+[
+  {
+    "id": "cs-bento-style",
+    "name": "style",
+    "label": "Style",
+    "required": false,
+    "locked": false,
+    "children": [
+      {
+        "id": "cs-bento-spacing",
+        "name": "spacing_alignment",
+        "label": "Spacing & alignment",
+        "required": false,
+        "locked": false,
+        "children": [
+          {
+            "id": "cs-bento-spacing-inner",
+            "name": "spacing",
+            "label": "Spacing",
+            "required": false,
+            "locked": false,
+            "children": [
+              {
+                "id": "cs-bento-desktop",
+                "name": "desktop",
+                "label": "Desktop",
+                "required": false,
+                "locked": false,
+                "children": [
+                  {
+                    "id": "cs-bento-dt-pt",
+                    "name": "padding_top",
+                    "label": "Top padding",
+                    "required": false,
+                    "locked": false,
+                    "display": "text",
+                    "inherited_value": {
+                      "default_value_path": "theme.spacing.desktop.vertical_spacing"
+                    },
+                    "min": 0,
+                    "step": 1,
+                    "suffix": "px",
+                    "type": "number"
+                  },
+                  {
+                    "id": "cs-bento-dt-pb",
+                    "name": "padding_bottom",
+                    "label": "Bottom padding",
+                    "required": false,
+                    "locked": false,
+                    "display": "text",
+                    "inherited_value": {
+                      "default_value_path": "theme.spacing.desktop.vertical_spacing"
+                    },
+                    "min": 0,
+                    "step": 1,
+                    "suffix": "px",
+                    "type": "number"
+                  }
+                ],
+                "tab": "STYLE",
+                "expanded": false,
+                "type": "group",
+                "default": {}
+              },
+              {
+                "id": "cs-bento-mobile",
+                "name": "mobile",
+                "label": "Mobile",
+                "required": false,
+                "locked": false,
+                "children": [
+                  {
+                    "id": "cs-bento-mb-pt",
+                    "name": "padding_top",
+                    "label": "Top padding",
+                    "required": false,
+                    "locked": false,
+                    "display": "text",
+                    "inherited_value": {
+                      "default_value_path": "theme.spacing.mobile.vertical_spacing"
+                    },
+                    "min": 0,
+                    "step": 1,
+                    "suffix": "px",
+                    "type": "number"
+                  },
+                  {
+                    "id": "cs-bento-mb-pb",
+                    "name": "padding_bottom",
+                    "label": "Bottom padding",
+                    "required": false,
+                    "locked": false,
+                    "display": "text",
+                    "inherited_value": {
+                      "default_value_path": "theme.spacing.mobile.vertical_spacing"
+                    },
+                    "min": 0,
+                    "step": 1,
+                    "suffix": "px",
+                    "type": "number"
+                  }
+                ],
+                "tab": "STYLE",
+                "expanded": false,
+                "type": "group",
+                "default": {}
+              }
+            ],
+            "tab": "STYLE",
+            "expanded": false,
+            "type": "group",
+            "default": {}
+          }
+        ],
+        "tab": "STYLE",
+        "expanded": false,
+        "type": "group",
+        "default": {}
+      }
+    ],
+    "tab": "STYLE",
+    "expanded": false,
+    "type": "group",
+    "default": {}
+  },
+  {
+    "id": "cs-bento-heading",
+    "name": "heading",
+    "label": "Heading",
+    "required": false,
+    "locked": false,
+    "default": "Built for impact",
+    "type": "text"
+  },
+  {
+    "id": "cs-bento-heading-type",
+    "name": "heading_type",
+    "label": "Heading type",
+    "required": false,
+    "locked": false,
+    "default": "h2",
+    "choices": [
+      ["h1", "H1"],
+      ["h2", "H2"],
+      ["h3", "H3"],
+      ["h4", "H4"]
+    ],
+    "type": "choice",
+    "display": "select"
+  },
+  {
+    "id": "cs-bento-summary",
+    "name": "summary",
+    "label": "Summary",
+    "required": false,
+    "locked": false,
+    "default": "See how we've helped industry leaders redefine their digital presence and exceed their growth targets.",
+    "type": "text"
+  },
+  {
+    "id": "cs-bento-cta-toggle",
+    "name": "add_header_cta",
+    "label": "Add header CTA",
+    "required": false,
+    "locked": false,
+    "default": true,
+    "type": "boolean",
+    "display": "toggle"
+  },
+  {
+    "id": "cs-bento-header-cta",
+    "name": "header_cta",
+    "label": "Header CTA",
+    "required": false,
+    "locked": false,
+    "visibility": {
+      "controlling_field": "cs-bento-cta-toggle",
+      "controlling_value_regex": "true",
+      "operator": "EQUAL"
+    },
+    "children": [
+      {
+        "id": "cs-bento-header-link",
+        "name": "link_field",
+        "label": "Link",
+        "required": false,
+        "locked": false,
+        "default": {
+          "url": {
+            "href": "#",
+            "type": "EXTERNAL"
+          },
+          "open_in_new_tab": false
+        },
+        "type": "link"
+      },
+      {
+        "id": "cs-bento-header-link-text",
+        "name": "link_text",
+        "label": "Link text",
+        "required": false,
+        "locked": false,
+        "default": "View all case studies",
+        "type": "text"
+      }
+    ],
+    "type": "group",
+    "default": {}
+  },
+  {
+    "id": "cs-bento-featured",
+    "name": "featured_case_study",
+    "label": "Featured case study",
+    "required": false,
+    "locked": false,
+    "children": [
+      {
+        "id": "cs-bento-feat-image",
+        "name": "image",
+        "label": "Background image",
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "width": 800,
+          "height": 600
+        }
+      },
+      {
+        "id": "cs-bento-feat-tag",
+        "name": "tag",
+        "label": "Tag label",
+        "required": false,
+        "locked": false,
+        "default": "Real Estate",
+        "type": "text"
+      },
+      {
+        "id": "cs-bento-feat-heading",
+        "name": "heading",
+        "label": "Heading",
+        "required": false,
+        "locked": false,
+        "default": "Moda Living",
+        "type": "text"
+      },
+      {
+        "id": "cs-bento-feat-summary",
+        "name": "summary",
+        "label": "Summary",
+        "required": false,
+        "locked": false,
+        "default": "Redefining the rental experience with a digital-first lifestyle platform and CRM integration.",
+        "type": "text"
+      },
+      {
+        "id": "cs-bento-feat-link",
+        "name": "link",
+        "label": "Link",
+        "required": false,
+        "locked": false,
+        "default": {
+          "url": {
+            "href": "#",
+            "type": "EXTERNAL"
+          },
+          "open_in_new_tab": false
+        },
+        "type": "link"
+      },
+      {
+        "id": "cs-bento-feat-link-text",
+        "name": "link_text",
+        "label": "Link text",
+        "required": false,
+        "locked": false,
+        "default": "Read the study",
+        "type": "text"
+      }
+    ],
+    "type": "group",
+    "default": {}
+  },
+  {
+    "id": "cs-bento-items",
+    "name": "case_studies",
+    "label": "Case studies",
+    "required": false,
+    "locked": false,
+    "occurrence": {
+      "min": 1,
+      "max": 4,
+      "default": 2
+    },
+    "children": [
+      {
+        "id": "cs-bento-item-tag",
+        "name": "tag",
+        "label": "Tag label",
+        "required": false,
+        "locked": false,
+        "default": "Manufacturing",
+        "type": "text"
+      },
+      {
+        "id": "cs-bento-item-heading",
+        "name": "heading",
+        "label": "Heading",
+        "required": false,
+        "locked": false,
+        "default": "Case Study Title",
+        "type": "text"
+      },
+      {
+        "id": "cs-bento-item-summary",
+        "name": "summary",
+        "label": "Summary",
+        "required": false,
+        "locked": false,
+        "default": "Brief description of the case study results and approach.",
+        "type": "text"
+      },
+      {
+        "id": "cs-bento-item-link",
+        "name": "link",
+        "label": "Link",
+        "required": false,
+        "locked": false,
+        "default": {
+          "url": {
+            "href": "#",
+            "type": "EXTERNAL"
+          },
+          "open_in_new_tab": false
+        },
+        "type": "link"
+      },
+      {
+        "id": "cs-bento-item-link-text",
+        "name": "link_text",
+        "label": "Link text",
+        "required": false,
+        "locked": false,
+        "default": "View case study",
+        "type": "text"
+      },
+      {
+        "id": "cs-bento-item-style",
+        "name": "background_style",
+        "label": "Background style",
+        "required": false,
+        "locked": false,
+        "default": "light",
+        "choices": [
+          ["light", "Light"],
+          ["brand", "Brand"]
+        ],
+        "type": "choice",
+        "display": "select"
+      }
+    ],
+    "type": "group",
+    "default": [
+      {
+        "tag": "Manufacturing",
+        "heading": "Caesarstone UK",
+        "summary": "Scaling lead generation by 300% through high-performance UX and automated marketing.",
+        "link_text": "View case study",
+        "background_style": "light"
+      },
+      {
+        "tag": "Public Sector",
+        "heading": "Fusion21",
+        "summary": "Modernizing procurement platforms for the digital age with complex HubSpot workflows.",
+        "link_text": "View case study",
+        "background_style": "brand"
+      }
+    ]
+  },
+  {
+    "id": "cs-bento-scrollid",
+    "name": "scrollid",
+    "label": "Scroll anchor ID",
+    "required": false,
+    "locked": false,
+    "default": "",
+    "type": "text"
+  }
+]

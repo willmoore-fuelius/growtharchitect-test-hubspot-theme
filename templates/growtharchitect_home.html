@@ -1,0 +1,155 @@
+<!--
+templateType: page
+isAvailableForNewContent: true
+enableDomainStylesheets: false
+label: GrowthArchitect - Home
+screenshotPath: ../images/template-previews/theme_preview.png
+-->
+
+{% extends "./layouts/base.html" %} {% block body %}
+<main id="main-content">
+	{% dnd_area 'home' class='body-container body-container--home', label='Main section' %}
+
+	{# Section 1: Hero #}
+	{% dnd_section %}
+	{% dnd_column offset=0, width=12 %}
+	{% dnd_row %}
+	{% dnd_module
+		path='/growtharchitect-test-hubspot-theme/modules/banners/banner_hero',
+		offset=0,
+		width=12
+	%}
+	{% end_dnd_module %}
+	{% end_dnd_row %}
+	{% end_dnd_column %}
+	{% end_dnd_section %}
+
+	{# Section 2: Quick Needs Grid #}
+	{% dnd_section %}
+	{% dnd_column offset=0, width=12 %}
+	{% dnd_row %}
+	{% dnd_module
+		path='/growtharchitect-test-hubspot-theme/modules/page/quick_links',
+		offset=0,
+		width=12
+	%}
+	{% end_dnd_module %}
+	{% end_dnd_row %}
+	{% end_dnd_column %}
+	{% end_dnd_section %}
+
+	{# Section 3: Logo Cloud #}
+	{% dnd_section %}
+	{% dnd_column offset=0, width=12 %}
+	{% dnd_row %}
+	{% dnd_module
+		path='/growtharchitect-test-hubspot-theme/modules/page/logo_section',
+		offset=0,
+		width=12
+	%}
+	{% end_dnd_module %}
+	{% end_dnd_row %}
+	{% end_dnd_column %}
+	{% end_dnd_section %}
+
+	{# Section 4: Web Development (Text & Media) #}
+	{% dnd_section %}
+	{% dnd_column offset=0, width=12 %}
+	{% dnd_row %}
+	{% dnd_module
+		path='/growtharchitect-test-hubspot-theme/modules/page/text_and_media',
+		offset=0,
+		width=12
+	%}
+	{% end_dnd_module %}
+	{% end_dnd_row %}
+	{% end_dnd_column %}
+	{% end_dnd_section %}
+
+	{# Section 5: HubSpot CRM (Text & Media - Reversed) #}
+	{% dnd_section %}
+	{% dnd_column offset=0, width=12 %}
+	{% dnd_row %}
+	{% dnd_module
+		path='/growtharchitect-test-hubspot-theme/modules/page/text_and_media',
+		offset=0,
+		width=12
+	%}
+	{% end_dnd_module %}
+	{% end_dnd_row %}
+	{% end_dnd_column %}
+	{% end_dnd_section %}
+
+	{# Section 6: Inbound Marketing (Text & Media) #}
+	{% dnd_section %}
+	{% dnd_column offset=0, width=12 %}
+	{% dnd_row %}
+	{% dnd_module
+		path='/growtharchitect-test-hubspot-theme/modules/page/text_and_media',
+		offset=0,
+		width=12
+	%}
+	{% end_dnd_module %}
+	{% end_dnd_row %}
+	{% end_dnd_column %}
+	{% end_dnd_section %}
+
+	{# Section 7: Case Studies Bento Grid #}
+	{% dnd_section %}
+	{% dnd_column offset=0, width=12 %}
+	{% dnd_row %}
+	{% dnd_module
+		path='/growtharchitect-test-hubspot-theme/modules/page/case_study_bento',
+		offset=0,
+		width=12
+	%}
+	{% end_dnd_module %}
+	{% end_dnd_row %}
+	{% end_dnd_column %}
+	{% end_dnd_section %}
+
+	{# Section 8: Testimonial #}
+	{% dnd_section %}
+	{% dnd_column offset=0, width=12 %}
+	{% dnd_row %}
+	{% dnd_module
+		path='/growtharchitect-test-hubspot-theme/modules/page/testimonial',
+		offset=0,
+		width=12
+	%}
+	{% end_dnd_module %}
+	{% end_dnd_row %}
+	{% end_dnd_column %}
+	{% end_dnd_section %}
+
+	{# Section 9: Partner Logos #}
+	{% dnd_section %}
+	{% dnd_column offset=0, width=12 %}
+	{% dnd_row %}
+	{% dnd_module
+		path='/growtharchitect-test-hubspot-theme/modules/page/logo_section',
+		offset=0,
+		width=12
+	%}
+	{% end_dnd_module %}
+	{% end_dnd_row %}
+	{% end_dnd_column %}
+	{% end_dnd_section %}
+
+	{# Section 10: Final CTA #}
+	{% dnd_section %}
+	{% dnd_column offset=0, width=12 %}
+	{% dnd_row %}
+	{% dnd_module
+		path='/growtharchitect-test-hubspot-theme/modules/page/call_to_action',
+		offset=0,
+		width=12
+	%}
+	{% end_dnd_module %}
+	{% end_dnd_row %}
+	{% end_dnd_column %}
+	{% end_dnd_section %}
+
+	{% end_dnd_area %}
+</main>
+{% endblock body %}
